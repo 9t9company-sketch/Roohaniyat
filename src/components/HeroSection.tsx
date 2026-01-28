@@ -33,20 +33,20 @@ const HeroSection = () => {
         </div>
 
         {/* Main Heading */}
-        <h1 className="font-urdu text-4xl md:text-6xl lg:text-7xl font-bold mb-6 text-glow leading-relaxed">
-          <span className="gradient-text-gold">زائچہ</span>
-          <span className="text-foreground mx-4">•</span>
-          <span className="gradient-text-emerald">استخارہ</span>
-          <span className="text-foreground mx-4">•</span>
-          <span className="gradient-text-gold">روحانی مسائل</span>
+        <h1 className="font-urdu text-4xl md:text-6xl lg:text-7xl font-bold mb-8 leading-[1.8]">
+          <span className="gradient-text-gold drop-shadow-[0_0_20px_hsl(45,85%,55%,0.5)]">زائچہ</span>
+          <span className="text-foreground/80 mx-3 md:mx-6">•</span>
+          <span className="gradient-text-emerald drop-shadow-[0_0_20px_hsl(158,64%,42%,0.5)]">استخارہ</span>
+          <span className="text-foreground/80 mx-3 md:mx-6">•</span>
+          <span className="gradient-text-gold drop-shadow-[0_0_20px_hsl(45,85%,55%,0.5)]">روحانی مسائل</span>
         </h1>
 
         {/* Subtitle */}
-        <p className="font-urdu text-xl md:text-2xl text-foreground/80 mb-4 max-w-2xl mx-auto leading-relaxed">
+        <p className="font-urdu text-xl md:text-2xl text-foreground/90 mb-6 max-w-2xl mx-auto leading-[2]">
           قرآن و سنت کی روشنی میں روحانی علاج
         </p>
         
-        <p className="font-urdu text-lg text-muted-foreground mb-12 max-w-xl mx-auto">
+        <p className="font-urdu text-lg md:text-xl text-muted-foreground mb-12 max-w-xl mx-auto leading-[2]">
           ہر قسم کے روحانی مسائل کا حل • کالا جادو • نظر بد • جنات کا علاج
         </p>
 
