@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Premium Islamic Spiritual Theme - Emerald & Cream */
+    
+    /* Base Colors */
+    --background: 155 30% 98%; /* Soft Mint White */
+    --foreground: 166 60% 15%; /* Deep Jungle Green */
+
+    /* Cards - Glass/White */
+    --card: 0 0% 100%;
+    --card-foreground: 166 60% 15%;
+
+    /* Popovers */
+    --popover: 0 0% 100%;
+    --popover-foreground: 166 60% 15%;
+
+    /* Primary - Noble Emerald */
+    --primary: 160 84% 39%; /* Rich Emerald */
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Royal Gold */
+    --secondary: 43 74% 66%; /* Elegant Gold */
+    --secondary-foreground: 166 60% 15%;
+
+    /* Muted/Subtle */
+    --muted: 155 20% 96%;
+    --muted-foreground: 166 30% 45%;
+
+    /* Accents */
+    --accent: 155 40% 92%; /* Soft Mint Highlight */
+    --accent-foreground: 166 60% 15%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Borders & Inputs */
+    --border: 160 20% 90%;
+    --input: 160 20% 90%;
+    --ring: 160 84% 39%;
+
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 166 60% 5%;
+    --foreground: 150 30% 98%;
+    --card: 166 60% 8%;
+    --card-foreground: 150 30% 98%;
+    --primary: 158 64% 50%;
+    --primary-foreground: 166 60% 5%;
+    --muted: 166 40% 15%;
+    --muted-foreground: 150 20% 70%;
+    --border: 166 40% 20%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+    background-image: 
+      radial-gradient(circle at 0% 0%, rgba(16, 185, 129, 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 100% 100%, rgba(212, 175, 55, 0.05) 0%, transparent 50%);
+  }
+  
+  /* Urdu Typography Overrides - CRITICAL for Readability */
+  .font-urdu {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    line-height: 2.6; /* Increased for better letter spacing */
+    padding-top: 1rem;
+    padding-bottom: 1rem; /* Prevent clipping of descenders */
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-urdu font-bold;
+  }
+}
+
+@layer components {
+  /* Premium Button */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl text-lg font-medium transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-white hover:bg-primary/90 hover:-translate-y-1 shadow-lg shadow-primary/25 h-14 px-8 border border-white/10;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-xl text-lg font-medium transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border-2 border-primary/20 text-primary hover:bg-primary/5 h-14 px-8 bg-white/50 backdrop-blur-sm;
+  }
+
+  /* Islamic Arch Shape */
+  .islamic-arch {
+    clip-path: polygon(0% 100%, 0% 35%, 50% 0%, 100% 35%, 100% 100%);
+  }
+  
+  .arch-top {
+     border-radius: 50% 50% 0 0;
+  }
+
+  /* Soft Pattern Overlay - Geometric */
+  .pattern-overlay {
+    background-image: radial-gradient(#059669 0.75px, transparent 0.75px);
+    background-size: 32px 32px;
+    opacity: 0.05;
+    mask-image: linear-gradient(to bottom, transparent, black, transparent);
+  }
+  
+  /* Glass Card */
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/40 shadow-xl shadow-primary/5;
+  }
+}
+
+@layer utilities {
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  }
+  
+  .drop-shadow-glow {
+    filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.3));
+  }
+  
+  .dir-rtl {
+    direction: rtl;
+  }
+  
+  .dir-ltr {
+    direction: ltr;
+  }
+}
