@@ -114,9 +114,9 @@
 }
 
 @layer components {
-  /* Glowing Text Effects - Single layer, no overlap */
+  /* Glowing Text Effects */
   .text-glow {
-    text-shadow: 0 0 15px hsl(var(--accent) / 0.4);
+    text-shadow: 0 0 10px hsl(var(--accent) / 0.45), 0 0 26px hsl(var(--accent) / 0.25);
   }
 
   .text-gold-glow {
