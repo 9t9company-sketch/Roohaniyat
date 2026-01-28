@@ -70,18 +70,18 @@ const services: Service[] = [
 
 const ServicesSection = () => {
   return (
-    <section id="services" className="relative py-24 overflow-hidden">
+    <section id="services" className="relative py-24">
       {/* Section Header */}
       <div className="container mx-auto px-4 mb-16 text-center">
-        <div className="inline-flex items-center gap-2 mb-4">
+        <div className="inline-flex items-center gap-2 mb-6 py-2">
           <Star className="h-5 w-5 text-secondary fill-secondary/50" />
-          <span className="font-urdu text-secondary text-lg">ہماری خدمات</span>
+          <span className="font-urdu text-secondary text-lg leading-loose">ہماری خدمات</span>
           <Star className="h-5 w-5 text-secondary fill-secondary/50" />
         </div>
-        <h2 className="font-urdu text-3xl md:text-4xl font-bold gradient-text-gold mb-4">
+        <h2 className="font-urdu text-3xl md:text-4xl font-bold gradient-text-gold mb-6 py-2 leading-loose">
           روحانی خدمات
         </h2>
-        <p className="font-urdu text-muted-foreground max-w-2xl mx-auto">
+        <p className="font-urdu text-muted-foreground max-w-2xl mx-auto leading-loose py-1">
           قرآن و سنت کی روشنی میں ہر قسم کے روحانی مسائل کا حل
         </p>
         <div className="section-divider mt-8 max-w-md mx-auto" />
