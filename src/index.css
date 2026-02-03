@@ -9,7 +9,7 @@
     /* Premium Islamic Spiritual Theme - Emerald & Cream */
     
     /* Base Colors */
-    --background: 155 30% 98%; /* Soft Mint White */
+    --background: 120 40% 95%; /* Light Green */
     --foreground: 166 60% 15%; /* Deep Jungle Green */
 
     /* Cards - Glass/White */
@@ -49,7 +49,7 @@
   }
 
   .dark {
-    --background: 166 60% 5%;
+    --background: 120 30% 10%; /* Dark Green */
     --foreground: 150 30% 98%;
     --card: 166 60% 8%;
     --card-foreground: 150 30% 98%;
@@ -80,12 +80,19 @@
   
   /* Urdu Typography Overrides - CRITICAL for Readability */
   .font-urdu {
-    font-family: 'Noto Nastaliq Urdu', serif;
-    line-height: 2.6; /* Increased for better letter spacing */
-    padding-top: 1rem;
-    padding-bottom: 1rem; /* Prevent clipping of descenders */
-    letter-spacing: 0.01em;
+    font-family: 'Noto Nastaliq Urdu', serif !important;
+    line-height: 4.0; /* DRAMATICALLY increased for Nastaliq script */
+    padding-top: 2rem;
+    padding-bottom: 2rem; /* More space for descenders */
+    letter-spacing: 0.02em;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
+    min-height: 2em; /* Much larger minimum height */
+    transform: translateY(0); /* Prevent any vertical clipping */
   }
+
+
 
   h1, h2, h3, h4, h5, h6 {
     @apply font-urdu font-bold;

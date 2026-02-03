@@ -51,15 +51,15 @@ const HeroSection = () => {
             </div>
 
             {/* Main Heading */}
-            <h1 className={`text-5xl md:text-7xl lg:text-8xl font-bold text-white tracking-wide drop-shadow-2xl animate-fade-in-up delay-100 ${isRtl ? 'font-urdu leading-[3.5] py-8' : 'font-sans leading-relaxed'}`}>
-              <span className={`block text-transparent bg-clip-text bg-gradient-to-b from-amber-200 to-amber-500 drop-shadow-sm mb-8 px-4 ${isRtl ? 'pt-6 pb-6' : ''}`}>{t('hero.mainTitle')}</span>
-              <span className={`text-3xl md:text-5xl text-emerald-100/90 font-normal block mt-8 drop-shadow-md ${isRtl ? 'leading-[2.5] py-4' : ''}`}>
+            <h1 className={`text-3xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide drop-shadow-2xl animate-fade-in-up delay-100 ${isRtl ? 'font-urdu leading-[5.0] py-16' : 'font-sans leading-relaxed'}`}>
+              <span className={`block text-transparent bg-clip-text bg-gradient-to-b from-amber-200 to-amber-500 drop-shadow-sm mb-8 px-4 ${isRtl ? 'pt-10 pb-10' : ''}`}>{t('hero.mainTitle')}</span>
+              <span className={`text-xl md:text-3xl lg:text-4xl text-emerald-100/90 font-normal block mt-8 drop-shadow-md ${isRtl ? 'leading-[4.0] py-8' : ''}`}>
                 {t('hero.subTitle')}
               </span>
             </h1>
 
             {/* Subtitles / Categories */}
-            <div className={`flex flex-wrap justify-center gap-4 md:gap-8 text-lg md:text-2xl text-emerald-100/80 mt-12 animate-fade-in-up delay-200 ${isRtl ? 'font-urdu leading-[2.2]' : 'font-sans'}`}>
+            <div className={`flex flex-wrap justify-center gap-4 md:gap-8 text-sm md:text-lg text-emerald-100/80 mt-12 animate-fade-in-up delay-200 ${isRtl ? 'font-urdu leading-[3.5] py-3' : 'font-sans'}`}>
               <span className="px-4 py-2 border-b border-transparent hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-default">{t('hero.categories.zaicha')}</span>
               <span className="text-amber-500/50 pt-2">•</span>
               <span className="px-4 py-2 border-b border-transparent hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-default">{t('hero.categories.istikhara')}</span>
@@ -69,7 +69,7 @@ const HeroSection = () => {
               <span className="px-4 py-2 border-b border-transparent hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-default">{t('hero.categories.business')}</span>
             </div>
 
-            <p className={`text-xl md:text-2xl text-emerald-100/70 max-w-2xl mx-auto mt-12 animate-fade-in-up delay-300 ${isRtl ? 'font-urdu leading-[2.4] py-2' : 'font-sans leading-loose'}`}>
+            <p className={`text-xl md:text-2xl text-emerald-100/70 max-w-2xl mx-auto mt-12 animate-fade-in-up delay-300 ${isRtl ? 'font-urdu leading-[3.0] py-3' : 'font-sans leading-loose'}`}>
               {t('hero.description')}
             </p>
 
